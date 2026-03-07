@@ -1,76 +1,81 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Navigation } from 'swiper/modules';
-import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Navigation, Autoplay } from 'swiper/modules';
+import { ChevronLeft, ChevronRight, ArrowUpRight } from 'lucide-react';
 
 // Swiper styles
 import 'swiper/css';
 import 'swiper/css/navigation';
 
-// Local images
-import clothingImg from '../../assets/banner/cate1_b88e3840-6968-463e-813c-2fd50a66faf9.webp';
-import sunglassesImg from '../../assets/banner/5_26d96db4-59e0-4b4d-89d5-c2f02c4c59b2.webp';
-import bagsImg from '../../assets/banner/bag.jpg';
-import accessories from '../../assets/banner/5k6g4b1d.jpg';
+import cloth from '../../assets/banner/clothing.webp';
+import sunglass from '../../assets/banner/sunglass.jpg';
+import bags from '../../assets/banner/bag.jpg';
+import fashion from '../../assets/banner/fashion.jpg';
+import accessories from '../../assets/banner/shoe.jpg';
 
 const Category = () => {
+  const swiperRef = useRef(null);
+
   const categories = [
-    { name: "Clothing", image: clothingImg, bgColor: "bg-[#F9F3F0]" },
-    { name: "Sunglasses", image: sunglassesImg, bgColor: "bg-[#F5F7F0]" },
-    { name: "Bags", image: bagsImg, bgColor: "bg-[#F9F0F1]" },
-    { name: "Fashion", image: clothingImg, bgColor: "bg-[#EBF2F7]" },
-    { name: "Accessories", image: accessories, bgColor: "bg-[#F2F2F2]" },
+    { name: 'Clothing', img: cloth },
+    { name: 'Sunglasses', img: sunglass },
+    { name: 'Bags', img: bags },
+    { name: 'Fashion', img: fashion },
+    { name: 'Accessories', img: accessories },
   ];
 
   return (
-    <section className="px-6 md:px-16 lg:px-24 py-16 bg-white text-black">
-      {/* Header */}
-      <div className="flex items-center justify-between mb-10">
-        <h2 className="text-xl md:text-2xl font-bold uppercase tracking-tight">
-          Shop by Categories
-        </h2>
-        
-        <div className="flex gap-3">
-          <button className="prev-btn btn btn-circle btn-outline btn-sm hover:bg-black hover:text-white border-gray-300 transition-all">
-            <ArrowLeft size={18} />
+    <div className='bg-white text-black p-6 md:p-10 font-sans'>
+      {/* Header Row */}
+      <div className="flex items-center justify-between mb-8">
+        <h3 className="font-bold text-xs tracking-[0.2em] uppercase">Shop by Categories</h3>
+
+        <div className="flex gap-2">
+          <button
+            onClick={() => swiperRef.current?.slidePrev()}
+            className="p-3 border border-gray-300 rounded-full hover:bg-black hover:text-white transition-all shadow-sm active:scale-95"
+          >
+            <ChevronLeft size={18} />
           </button>
-          <button className="next-btn btn btn-circle btn-outline btn-sm hover:bg-black hover:text-white border-gray-300 transition-all">
-            <ArrowRight size={18} />
+          <button
+            onClick={() => swiperRef.current?.slideNext()}
+            className="p-3 border border-gray-300 rounded-full hover:bg-black hover:text-white transition-all shadow-sm active:scale-95"
+          >
+            <ChevronRight size={18} />
           </button>
         </div>
       </div>
 
-      {/* Main Container: Slider on left, Fixed card on right */}
       <div className="flex flex-col lg:flex-row gap-6">
-        
-        {/* 1. The Category Slider (Flexible Width) */}
-        <div className="w-full lg:w-[75%]">
+        {/* SLIDER SECTION */}
+        <div className="flex-1 min-w-0">
           <Swiper
-            modules={[Navigation]}
-            navigation={{
-              prevEl: '.prev-btn',
-              nextEl: '.next-btn',
+            onBeforeInit={(swiper) => {
+              swiperRef.current = swiper;
             }}
-            spaceBetween={20}
+            modules={[Navigation, Autoplay]}
+            spaceBetween={24}
+            slidesPerView={2}
             breakpoints={{
-              320: { slidesPerView: 1.2 }, // Mobile
-              640: { slidesPerView: 2.2 }, // Tablet
-              1024: { slidesPerView: 3 },  // Desktop inside the 75% container
+              320: { slidesPerView: 1.2, spaceBetween: 16 }, // Improved mobile peek
+              640: { slidesPerView: 1.5 },
+              1024: { slidesPerView: 2.2 },
             }}
             className="mySwiper"
           >
             {categories.map((cat, index) => (
               <SwiperSlide key={index}>
-                <div className={`relative group overflow-hidden rounded-2xl h-[400px] md:h-[450px] ${cat.bgColor} flex items-center justify-center`}>
+                <div className="relative h-[250px] md:h-[440px] rounded-2xl group cursor-pointer overflow-hidden bg-gray-100">
                   <img
-                    src={cat.image}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    src={cat.img}
                     alt={cat.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute bottom-6 left-6">
-                    <button className="bg-white text-black px-8 py-2.5 rounded-lg font-bold text-sm shadow-sm hover:bg-black hover:text-white transition-all duration-300 uppercase tracking-wide">
+                  <div className="absolute bottom-8 left-8">
+                    <span className="bg-white px-8 py-3 rounded-lg text-[13px] font-bold shadow-md tracking-tight 
+hover:bg-black hover:text-white transition-colors duration-300 cursor-pointer">
                       {cat.name}
-                    </button>
+                    </span>
                   </div>
                 </div>
               </SwiperSlide>
@@ -78,23 +83,20 @@ const Category = () => {
           </Swiper>
         </div>
 
-        {/* 2. The Fixed "Discover" Card (Static Width) */}
-        <div className="w-full lg:w-[25%]">
-          <div className="border border-neutral-200 rounded-2xl h-[400px] md:h-[450px] flex flex-col justify-end p-10 group cursor-pointer hover:border-black transition-all duration-500 bg-white">
-            <div className="mb-auto">
-              {/* This pushes content to bottom like your mobile reference */}
-            </div>
-            <h3 className="text-3xl font-light leading-tight text-neutral-800 mb-8">
-              Discover <br /> <span className="font-bold">all new items</span>
-            </h3>
-            <div className="w-14 h-14 rounded-full border border-black flex items-center justify-center group-hover:bg-black group-hover:text-white transition-all duration-500 transform group-hover:rotate-45">
-              <ArrowUpRight size={24} />
-            </div>
+        {/* FIXED DISCOVER CARD - Updated for Mobile Visibility */}
+        <div className="lg:w-[350px] w-full border border-gray-200 rounded-2xl p-6 md:p-10 flex flex-row lg:flex-col items-center lg:items-start justify-between lg:justify-end relative h-auto lg:h-[480px] shrink-0 hover:border-black transition-all group cursor-pointer">
+          <div className="lg:mb-8">
+            <h2 className="text-xl md:text-2xl lg:text-4xl font-normal leading-[1.1] tracking-tight text-gray-800">
+              Discover <br className="hidden lg:block" />
+              <span className="text-gray-500 ml-1 lg:ml-0">all new items</span>
+            </h2>
           </div>
+          <button className="w-12 h-12 lg:w-14 lg:h-14 border border-gray-300 rounded-full flex items-center justify-center group-hover:bg-black group-hover:text-white transition-all">
+            <ArrowUpRight size={24} lg:size={28} strokeWidth={1.5} />
+          </button>
         </div>
-
       </div>
-    </section>
+    </div>
   );
 };
 

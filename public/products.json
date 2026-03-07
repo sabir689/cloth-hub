@@ -1,0 +1,907 @@
+[
+    {
+        "id": 2,
+        "title": "Premium Leather Travel Bag",
+        "category": "Bags",
+        "price": 120,
+        "salePrice": 95,
+        "colors": [
+            "Brown",
+            "Black"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1585386959984-a415522e3e04?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1576866209836-22a4daf1ea19?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1536305030014-2b8d6bbf4cf6?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.6,
+        "reviews": 210,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 3,
+        "title": "Baby Cotton Romper",
+        "category": "Baby",
+        "price": 20,
+        "salePrice": 15,
+        "colors": [
+            "Pink",
+            "Blue",
+            "White"
+        ],
+        "sizes": [
+            "0-6M",
+            "6-12M"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1582488996416-fa76a03813ab?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1599106277763-3891d8614be8?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1600404451193-51d017d95db6?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.5,
+        "reviews": 90,
+        "badge": "Sale"
+    },
+    {
+        "id": 4,
+        "title": "Summer Bikini Set",
+        "category": "Bikini",
+        "price": 35,
+        "salePrice": 27,
+        "colors": [
+            "Red",
+            "Black",
+            "Yellow"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1520962918058-09d4144a0f13?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.2,
+        "reviews": 150,
+        "badge": "Trending"
+    },
+    {
+        "id": 5,
+        "title": "Kids Adventure Shorts",
+        "category": "Boys",
+        "price": 18,
+        "salePrice": 14,
+        "colors": [
+            "Green",
+            "Blue"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1598366189030-38ab2f465c95?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1580910051075-8b7bbeb2699f?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.4,
+        "reviews": 60,
+        "badge": "Sale"
+    },
+    {
+        "id": 6,
+        "title": "Camping Hiking Backpack",
+        "category": "Camp and Hike",
+        "price": 75,
+        "salePrice": 60,
+        "colors": [
+            "Army Green",
+            "Black"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1597764695182-a04928454e21?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1519465289559-2a221a66b9b7?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1570237226567-fb52c77fa1b0?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.7,
+        "reviews": 180,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 7,
+        "title": "Portable Camping Tent",
+        "category": "Camping",
+        "price": 150,
+        "salePrice": 120,
+        "colors": [
+            "Green",
+            "Orange"
+        ],
+        "sizes": [
+            "2 Person",
+            "4 Person"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1529945510855-802c4d95e6f6?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1504280390367-361c6d9f38d8?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1492710842823-4a54bbbaa67e?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.6,
+        "reviews": 98,
+        "badge": "Sale"
+    },
+    {
+        "id": 8,
+        "title": "Handmade Ceramic Vase",
+        "category": "Ceramic",
+        "price": 40,
+        "salePrice": 32,
+        "colors": [
+            "White",
+            "Beige"
+        ],
+        "sizes": [
+            "Medium"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1506905925346-21bda4d42b9e?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1508873696983-2dfd5898f5a0?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.3,
+        "reviews": 70,
+        "badge": "Popular"
+    },
+    {
+        "id": 9,
+        "title": "Men's Slim Fit Shirt",
+        "category": "Clothing Men",
+        "price": 30,
+        "salePrice": 22,
+        "colors": [
+            "Blue",
+            "White",
+            "Black"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1562158070-622a0172b85a?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.4,
+        "reviews": 130,
+        "badge": "Sale"
+    },
+    {
+        "id": 10,
+        "title": "Coastal Theme Wall Decor",
+        "category": "Coastal Serenity",
+        "price": 55,
+        "salePrice": 45,
+        "colors": [
+            "Blue",
+            "White"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1502673530728-f79b4cab31b1?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1506973035872-a4f9c6a0ab66?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1490971629011-9d7fbcff24db?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.2,
+        "reviews": 40,
+        "badge": "New"
+    },
+    {
+        "id": 11,
+        "title": "Organic Face Cream",
+        "category": "Cosmetic",
+        "price": 28,
+        "salePrice": 20,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "100ml"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1512070679279-c7839bbf72f5?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1581579188895-9b9cb5c121e8?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1600185361657-89cfced64afa?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.5,
+        "reviews": 200,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 12,
+        "title": "Modern Table Decor",
+        "category": "Decor",
+        "price": 65,
+        "salePrice": 50,
+        "colors": [
+            "Gold",
+            "Black"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1533777324565-a040eb52fac2?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1493666438817-866a913d9934?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.4,
+        "reviews": 75,
+        "badge": "Trending"
+    },
+    {
+        "id": 13,
+        "title": "Elegant Summer Dress",
+        "category": "Dresses",
+        "price": 45,
+        "salePrice": 35,
+        "colors": [
+            "Red",
+            "Pink",
+            "White"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1520975698510-7f902efb7615?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1534850336045-c75c7f85f96d?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1520974730907-c907a42aeea6?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.6,
+        "reviews": 160,
+        "badge": "Sale"
+    },
+    {
+        "id": 14,
+        "title": "Organic Protein Snack",
+        "category": "Food",
+        "price": 12,
+        "salePrice": 9,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "Pack"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1563805042-7684a36b8d79?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1598514982939-f41b9a8cf23d?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.1,
+        "reviews": 45,
+        "badge": "Healthy"
+    },
+    {
+        "id": 15,
+        "title": "Digital Gift Card",
+        "category": "Gift Card Popular",
+        "price": 50,
+        "salePrice": 50,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "Digital"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1517949908114-7a7f7f6c7ec4?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1587915549949-8c716d6b13c8?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1511810126063-d34b161d4bb0?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.8,
+        "reviews": 300,
+        "badge": "Popular"
+    },
+    {
+        "id": 16,
+        "title": "Girls Floral Top",
+        "category": "Girls",
+        "price": 22,
+        "salePrice": 17,
+        "colors": [
+            "Pink",
+            "Yellow"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1598366189183-c0bc0dcbf491?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1568615241277-22f0db6660c3?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1561020270-3bcd03b1de92?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.4,
+        "reviews": 55,
+        "badge": "Sale"
+    },
+    {
+        "id": 17,
+        "title": "Halloween Pumpkin Hoodie",
+        "category": "Halloween clothing",
+        "price": 38,
+        "salePrice": 29,
+        "colors": [
+            "Black",
+            "Orange"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1601582583993-e491b89ceebd?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1601043518428-5d8da5f887c7?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1601964132768-45beac76e837?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.3,
+        "reviews": 88,
+        "badge": "Seasonal"
+    },
+    {
+        "id": 18,
+        "title": "Healthy Protein Shake",
+        "category": "Healthy",
+        "price": 35,
+        "salePrice": 28,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "500g"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1580910051075-8b7bbeb2699f?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1572441710265-3c8db50986de?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.7,
+        "reviews": 140,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 19,
+        "title": "Modern Wooden Sofa",
+        "category": "Home Furniture",
+        "price": 450,
+        "salePrice": 380,
+        "colors": [
+            "Brown",
+            "Beige"
+        ],
+        "sizes": [
+            "3 Seat"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1493666438817-866a913d9934?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1550583724-b269a6f51bb4?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.6,
+        "reviews": 33,
+        "badge": "Luxury"
+    },
+    {
+        "id": 20,
+        "title": "Men Casual Hoodie",
+        "category": "Men",
+        "price": 42,
+        "salePrice": 33,
+        "colors": [
+            "Black",
+            "Gray",
+            "Green"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://images.unsplash.com/photo-1520974723587-cf0dba0db5f1?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1520974723587-4a4822011d28?auto=format&fit=crop&w=600&q=80",
+            "https://images.unsplash.com/photo-1593032457868-13db47f130ef?auto=format&fit=crop&w=600&q=80"
+        ],
+        "rating": 4.5,
+        "reviews": 112,
+        "badge": "Trending"
+    },
+    {
+        "id": 21,
+        "title": "Women's Stylish Handbag",
+        "category": "Women",
+        "price": 65,
+        "salePrice": 52,
+        "colors": [
+            "Pink",
+            "Black",
+            "White"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product21/600/700",
+            "https://picsum.photos/seed/product21a/600/700",
+            "https://picsum.photos/seed/product21b/600/700"
+        ],
+        "rating": 4.7,
+        "reviews": 190,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 22,
+        "title": "Wireless Noise-Canceling Headphones",
+        "category": "Electronics",
+        "price": 150,
+        "salePrice": 120,
+        "colors": [
+            "Black",
+            "White"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product22/600/700",
+            "https://picsum.photos/seed/product22a/600/700",
+            "https://picsum.photos/seed/product22b/600/700"
+        ],
+        "rating": 4.6,
+        "reviews": 210,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 23,
+        "title": "Stylish Leather Belt",
+        "category": "Men",
+        "price": 35,
+        "salePrice": 28,
+        "colors": [
+            "Black",
+            "Brown"
+        ],
+        "sizes": [
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product23/600/700",
+            "https://picsum.photos/seed/product23a/600/700",
+            "https://picsum.photos/seed/product23b/600/700"
+        ],
+        "rating": 4.4,
+        "reviews": 85,
+        "badge": "Trending"
+    },
+    {
+        "id": 24,
+        "title": "Kids Play Tent",
+        "category": "Boys",
+        "price": 60,
+        "salePrice": 50,
+        "colors": [
+            "Red",
+            "Blue",
+            "Green"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product24/600/700",
+            "https://picsum.photos/seed/product24a/600/700",
+            "https://picsum.photos/seed/product24b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 95,
+        "badge": "Sale"
+    },
+    {
+        "id": 25,
+        "title": "Luxury Cotton Bedsheet Set",
+        "category": "Home Furniture",
+        "price": 120,
+        "salePrice": 95,
+        "colors": [
+            "White",
+            "Beige",
+            "Gray"
+        ],
+        "sizes": [
+            "King",
+            "Queen"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product25/600/700",
+            "https://picsum.photos/seed/product25a/600/700",
+            "https://picsum.photos/seed/product25b/600/700"
+        ],
+        "rating": 4.7,
+        "reviews": 60,
+        "badge": "Luxury"
+    },
+    {
+        "id": 26,
+        "title": "Organic Herbal Shampoo",
+        "category": "Cosmetic",
+        "price": 18,
+        "salePrice": 14,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "200ml"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product26/600/700",
+            "https://picsum.photos/seed/product26a/600/700",
+            "https://picsum.photos/seed/product26b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 150,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 27,
+        "title": "Summer Linen Shirt",
+        "category": "Men",
+        "price": 40,
+        "salePrice": 32,
+        "colors": [
+            "Blue",
+            "White"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product27/600/700",
+            "https://picsum.photos/seed/product27a/600/700",
+            "https://picsum.photos/seed/product27b/600/700"
+        ],
+        "rating": 4.4,
+        "reviews": 100,
+        "badge": "Trending"
+    },
+    {
+        "id": 28,
+        "title": "Kids Summer Sandals",
+        "category": "Girls",
+        "price": 25,
+        "salePrice": 20,
+        "colors": [
+            "Pink",
+            "Blue",
+            "Yellow"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product28/600/700",
+            "https://picsum.photos/seed/product28a/600/700",
+            "https://picsum.photos/seed/product28b/600/700"
+        ],
+        "rating": 4.3,
+        "reviews": 55,
+        "badge": "Sale"
+    },
+    {
+        "id": 29,
+        "title": "Portable Bluetooth Speaker",
+        "category": "Electronics",
+        "price": 80,
+        "salePrice": 65,
+        "colors": [
+            "Black",
+            "Red",
+            "Blue"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product29/600/700",
+            "https://picsum.photos/seed/product29a/600/700",
+            "https://picsum.photos/seed/product29b/600/700"
+        ],
+        "rating": 4.6,
+        "reviews": 200,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 30,
+        "title": "Decorative Wall Clock",
+        "category": "Decor",
+        "price": 50,
+        "salePrice": 38,
+        "colors": [
+            "Black",
+            "White",
+            "Brown"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product30/600/700",
+            "https://picsum.photos/seed/product30a/600/700",
+            "https://picsum.photos/seed/product30b/600/700"
+        ],
+        "rating": 4.4,
+        "reviews": 70,
+        "badge": "Popular"
+    },
+    {
+        "id": 31,
+        "title": "Women's Casual Sneakers",
+        "category": "Women",
+        "price": 55,
+        "salePrice": 45,
+        "colors": [
+            "White",
+            "Pink",
+            "Gray"
+        ],
+        "sizes": [
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product31/600/700",
+            "https://picsum.photos/seed/product31a/600/700",
+            "https://picsum.photos/seed/product31b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 130,
+        "badge": "Trending"
+    },
+    {
+        "id": 32,
+        "title": "Organic Green Tea Pack",
+        "category": "Food",
+        "price": 15,
+        "salePrice": 12,
+        "colors": [
+            "Default"
+        ],
+        "sizes": [
+            "Pack"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product32/600/700",
+            "https://picsum.photos/seed/product32a/600/700",
+            "https://picsum.photos/seed/product32b/600/700"
+        ],
+        "rating": 4.6,
+        "reviews": 80,
+        "badge": "Healthy"
+    },
+    {
+        "id": 33,
+        "title": "Camping Sleeping Bag",
+        "category": "Camp and Hike",
+        "price": 70,
+        "salePrice": 55,
+        "colors": [
+            "Blue",
+            "Green"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product33/600/700",
+            "https://picsum.photos/seed/product33a/600/700",
+            "https://picsum.photos/seed/product33b/600/700"
+        ],
+        "rating": 4.7,
+        "reviews": 120,
+        "badge": "Best Seller"
+    },
+    {
+        "id": 34,
+        "title": "Elegant Evening Gown",
+        "category": "Dresses",
+        "price": 120,
+        "salePrice": 95,
+        "colors": [
+            "Red",
+            "Black",
+            "Blue"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product34/600/700",
+            "https://picsum.photos/seed/product34a/600/700",
+            "https://picsum.photos/seed/product34b/600/700"
+        ],
+        "rating": 4.8,
+        "reviews": 180,
+        "badge": "Luxury"
+    },
+    {
+        "id": 35,
+        "title": "Men's Sports Watch",
+        "category": "Men",
+        "price": 90,
+        "salePrice": 75,
+        "colors": [
+            "Black",
+            "Silver"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product35/600/700",
+            "https://picsum.photos/seed/product35a/600/700",
+            "https://picsum.photos/seed/product35b/600/700"
+        ],
+        "rating": 4.6,
+        "reviews": 140,
+        "badge": "Trending"
+    },
+    {
+        "id": 36,
+        "title": "Kids School Backpack",
+        "category": "Boys",
+        "price": 35,
+        "salePrice": 28,
+        "colors": [
+            "Red",
+            "Blue"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product36/600/700",
+            "https://picsum.photos/seed/product36a/600/700",
+            "https://picsum.photos/seed/product36b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 110,
+        "badge": "Sale"
+    },
+    {
+        "id": 37,
+        "title": "Decorative Candle Set",
+        "category": "Home Decor",
+        "price": 25,
+        "salePrice": 20,
+        "colors": [
+            "White",
+            "Gold",
+            "Beige"
+        ],
+        "sizes": [
+            "Standard"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product37/600/700",
+            "https://picsum.photos/seed/product37a/600/700",
+            "https://picsum.photos/seed/product37b/600/700"
+        ],
+        "rating": 4.3,
+        "reviews": 60,
+        "badge": "Popular"
+    },
+    {
+        "id": 38,
+        "title": "Women's Yoga Pants",
+        "category": "Women",
+        "price": 40,
+        "salePrice": 32,
+        "colors": [
+            "Black",
+            "Gray"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product38/600/700",
+            "https://picsum.photos/seed/product38a/600/700",
+            "https://picsum.photos/seed/product38b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 90,
+        "badge": "Trending"
+    },
+    {
+        "id": 39,
+        "title": "Portable Water Bottle",
+        "category": "Healthy",
+        "price": 20,
+        "salePrice": 15,
+        "colors": [
+            "Blue",
+            "Green",
+            "Pink"
+        ],
+        "sizes": [
+            "500ml"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product39/600/700",
+            "https://picsum.photos/seed/product39a/600/700",
+            "https://picsum.photos/seed/product39b/600/700"
+        ],
+        "rating": 4.4,
+        "reviews": 70,
+        "badge": "Popular"
+    },
+    {
+        "id": 40,
+        "title": "Men's Casual Sneakers",
+        "category": "Men",
+        "price": 55,
+        "salePrice": 45,
+        "colors": [
+            "White",
+            "Black",
+            "Gray"
+        ],
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "images": [
+            "https://picsum.photos/seed/product40/600/700",
+            "https://picsum.photos/seed/product40a/600/700",
+            "https://picsum.photos/seed/product40b/600/700"
+        ],
+        "rating": 4.5,
+        "reviews": 130,
+        "badge": "Trending"
+    }
+]
